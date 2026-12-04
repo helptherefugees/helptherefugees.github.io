@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T09:11:31.940Z",
+  "checkedAt": "2026-12-04T18:05:34.686Z",
   "reportingYear": 2026,
   "reportingYears": {
     "population": 2026,
@@ -7,7 +7,7 @@
     "idmc": 2026,
     "demographics": 2025
   },
-  "totalForciblyDisplaced": 118900779,
+  "totalForciblyDisplaced": 119096154,
   "childrenPercentage": 41,
   "source": "UNHCR Refugee Data Finder",
   "sourceUrl": "https://www.unhcr.org/refugee-statistics/"
